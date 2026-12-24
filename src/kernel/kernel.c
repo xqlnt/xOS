@@ -13,7 +13,7 @@ void kernel_main(void) {
     // const: the characters should not be modified.
     // char: character data type.
     // *message: pointer to the first character.
-    const char *message = "Hello World!";
+    const char *message = "Hello Bare Metal!";
 
     // int i = 0: start at the first character.
     // message[i] != '\0': continue until the string ends.
